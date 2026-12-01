@@ -1,2 +1,2 @@
-FROM atendai/evolution-api:v2.1.1
+FROM evoapicloud/evolution-api:latest
 EXPOSE 8080
